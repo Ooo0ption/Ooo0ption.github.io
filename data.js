@@ -29,16 +29,16 @@ window.SITE_DATA = {
     email: "yfangbs@connect.ust.hk",
     name: "Yijia Fang",
     nameCn: "", // 如需显示中文名可填写
-    subtitle: [
-      { text: "Ph.D. Student in Computer Science @ " },
-      {
-        text: "The Hong Kong University of Science and Technology (HKUST)",
-        url: "https://hkust.edu.hk/",
-      },
-    ],
+    // subtitle: [
+    //   { text: "Ph.D. Student in Computer Science @ " },
+    //   {
+    //     text: "The Hong Kong University of Science and Technology (HKUST)",
+    //     url: "https://hkust.edu.hk/",
+    //   },
+    // ],
     // 个人简介段落（支持 **加粗** 和 [文字](链接)）
     bio: [
-      "I am a Ph.D. student in Computer Science at **HKUST**. My research interests lie in **Authentication**, **Applied Cryptography**, and **LLM Governance**.",
+      "Hi!!! I am a Ph.D. student in Computer Science at **HKUST**. My research interests lie in **Authentication**, **Applied Cryptography**, and **LLM Governance**.",
       "Currently, I am focusing on real-world model quality issues in third-party and relay LLM APIs. As our current solution, we have proposed **[KBF](#projects)** for black-box LLM API auditing, with more related work upcoming.",
       "Previously, I received my M.S. and B.S. from **Beihang University**.",
     ],
