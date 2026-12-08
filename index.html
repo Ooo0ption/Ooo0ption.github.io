@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yijia Fang</title>
+  <meta
+    name="description"
+    content="Personal academic homepage of Yijia Fang."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 背景装饰：科技感细网格 + 浅蓝浅粉柔和光晕 -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-blue" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-pink" aria-hidden="true"></div>
+
+  <!-- 顶部毛玻璃导航栏 -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span class="mono" id="siteBrand"></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#projects">Open Source</a>
+        <a href="#activities">Activities</a>
+        <a href="#experience">Experience</a>
+        <a href="#honors">Honors</a>
+        <a href="#life">Beyond Research</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#" class="btn btn-sm btn-outline" id="cvLink" target="_blank" rel="noopener">CV.pdf</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#about">About</a>
+      <a href="#publications">Publications</a>
+      <a href="#projects">Open Source</a>
+      <a href="#talks">Talks</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#honors">Honors</a>
+    </div>
+  </header>
+
+  <!-- 页面主体：内容全部由 data.js 渲染 -->
+  <main id="top" class="container">
+    <section id="about" class="hero"></section>
+
+    <section id="publications" class="section">
+      <div class="section-header">
+        <span class="section-eyebrow mono">01</span>
+        <h2 class="section-title">Publications</h2>
+      </div>
+      <div class="row-list" id="pubList"></div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-header">
+        <span class="section-eyebrow mono">02</span>
+        <h2 class="section-title">Open-Source Projects</h2>
+      </div>
+      <div class="oss-grid" id="projectList"></div>
+    </section>
+
+    <section id="activities" class="section">
+      <div class="section-header">
+        <span class="section-eyebrow mono">03</span>
+        <h2 class="section-title">Activities</h2>
+      </div>
+      <div class="row-list" id="activitiesList"></div>
+      <p class="talks-banner" id="activitiesNote"></p>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="section-header">
+        <span class="section-eyebrow mono">04</span>
+        <h2 class="section-title">Education &amp; Experience</h2>
+      </div>
+      <div class="row-list" id="expList"></div>
+    </section>
+
+    <section id="honors" class="section">
+      <div class="section-header">
+        <span class="section-eyebrow mono">05</span>
+        <h2 class="section-title">Honors</h2>
+      </div>
+      <div class="row-list" id="honorsList"></div>
+    </section>
+
+    <section id="life" class="section">
+      <div class="section-header">
+        <span class="section-eyebrow mono">06</span>
+        <h2 class="section-title">Beyond Research</h2>
+      </div>
+      <div class="life-list" id="lifeList"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="mono" id="footerCopy"></p>
+      <p class="mono" id="footerUpdated"></p>
+    </div>
+  </footer>
+
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- 先加载数据，再执行渲染逻辑 -->
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
